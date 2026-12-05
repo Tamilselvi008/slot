@@ -141,4 +141,3 @@ Execute the program using runserver command.
 
 ## RESULT
 The program for creating slot timetable using basic HTML tags is executed successfully.
->>>>>>> 5b07615b495742f7435a0af8cb26c62aaf14ed6f
